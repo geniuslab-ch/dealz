@@ -50,7 +50,7 @@
     CURRENCIES: ["CHF", "EUR", "GBP", "USD"],
     YEAR_MONTHS: 10,
     CONVERSATIONS_INCLUDED: 100,
-    ONCE_UNTIL: "2027-01-01T00:00:00+01:00",
+    ONCE_UNTIL: "2027-04-01T00:00:00+02:00",
     /** Price list for a currency code (any case); CHF when unknown. */
     list: function (code) {
       return PRICES[String(code || "").toUpperCase()] || PRICES.CHF;
