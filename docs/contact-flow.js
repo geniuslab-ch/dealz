@@ -41,8 +41,8 @@
     return null;
   }
 
-  // Lifetime access, as a launch offer: offered until the end of 2026 only.
-  const ONE_TIME_UNTIL = new Date("2027-01-01T00:00:00+01:00");
+  // Lifetime access, as a launch offer: offered until 31 March 2027 only.
+  const ONE_TIME_UNTIL = new Date("2027-04-01T00:00:00+02:00");
   const oneTimeOpen = () => new Date() < ONE_TIME_UNTIL;
 
   // Prices are shown in the visitor's currency (docs/currency.js), each
@@ -241,7 +241,7 @@
       de: "Zahlung abgebrochen — es wurde nichts belastet. Ihre Anfrage ist erfasst: Sie können jederzeit fortfahren.", it: "Pagamento annullato: non è stato addebitato nulla. La vostra richiesta è registrata: potete riprenderla quando volete.",
     },
     "🚀 OFFRE DE LANCEMENT": { en: "🚀 LAUNCH OFFER", de: "🚀 EINFÜHRUNGSANGEBOT", it: "🚀 OFFERTA DI LANCIO" },
-    "Jusqu'au 31 décembre 2026.": { en: "Until 31 December 2026.", de: "Bis 31. Dezember 2026.", it: "Fino al 31 dicembre 2026." },
+    "Jusqu'au 31 mars 2027.": { en: "Until 31 March 2027.", de: "Bis 31. März 2027.", it: "Fino al 31 marzo 2027." },
     "2 mois offerts, et {setup} d'installation économisés.": { en: "2 months free, and you save {setup} on setup.", de: "2 Monate gratis, und Sie sparen {setup} bei der Einrichtung.", it: "2 mesi offerti, e risparmiate {setup} sulla messa in servizio." },
     "2 mois offerts.": { en: "2 months free.", de: "2 Monate gratis.", it: "2 mesi offerti." },
     "Vous êtes plusieurs à gérer les réservations, ou la gestion des agendas devient compliquée — SCALE ajoute les collaborateurs, les agendas partagés et la répartition automatique dont vous avez besoin.": {
@@ -664,7 +664,7 @@
     onetimeCard.appendChild(el("div", "flow-billing-label", "Paiement unique"));
     onetimeCard.appendChild(el("div", "flow-billing-price", oneTimeLabel(onetime)));
     onetimeCard.appendChild(el("div", "flow-billing-line", "Accès à vie, sans abonnement."));
-    onetimeCard.appendChild(el("div", "flow-billing-line", "Jusqu'au 31 décembre 2026."));
+    onetimeCard.appendChild(el("div", "flow-billing-line", "Jusqu'au 31 mars 2027."));
     const pickOnetime = el("button", "btn btn-secondary flow-billing-pick", "Choisir paiement unique");
     pickOnetime.type = "button";
     pickOnetime.addEventListener("click", () => chooseBilling(wrap, "onetime", monthly, yearly, onetime));
